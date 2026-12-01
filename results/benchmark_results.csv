@@ -1,0 +1,7 @@
+algorithm,dataset_size,repetitions,average_seconds,min_seconds,max_seconds
+Counting Sort,10000,5,0.001111,0.001085,0.001156
+Merge Sort,10000,5,0.017739,0.017660,0.017805
+Built-in sorted(),10000,5,0.000924,0.000897,0.000999
+Counting Sort,100000,5,0.011318,0.011052,0.011713
+Merge Sort,100000,5,0.211416,0.209245,0.215607
+Built-in sorted(),100000,5,0.010008,0.009859,0.010121
